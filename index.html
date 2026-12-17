@@ -443,9 +443,55 @@ header{padding-top:15px;padding-bottom:15px}
     height: 100% !important;
     object-fit: contain !important;
   }
-}      
-</style>
+}
+/* FINAL A4 SCREEN PREVIEW */
+@media screen {
+  #printArea.a4-preview {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 340px !important;
+    height: auto !important;
+    aspect-ratio: 210 / 297 !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background: #fff !important;
+    border: 1px solid #cbd5e1 !important;
+    overflow: hidden !important;
+  }
 
+  #printArea .a4-label {
+    display: none !important;
+  }
+
+  #printArea .card-slot[hidden],
+  #printArea .print-single[hidden] {
+    display: none !important;
+  }
+
+  #printArea #singleSlot {
+    position: absolute !important;
+    top: 7% !important;
+    left: 29.6% !important;
+    width: 40.8% !important;
+    height: 18.2% !important;
+    inset: auto !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+  }
+
+  #printArea #singleSlot img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+}
+   
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"चाहत जनसेवा केंद्र","telephone":"+91-8853846340","email":"RAJU8853LAMA@gmail.com","description":"फोटो रिसाइजर, आधार A4 प्रिंट, PAN फोटो-सिग्नेचर और जनसेवा केंद्र की ऑनलाइन सहायता सेवाएँ"}
 </script>
